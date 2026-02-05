@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Canbo Hotel - Experience serenity meets luxury at our waterfall view resort in Sri Lanka. Book your stay today for an unforgettable experience.">
+    <meta name="keywords" content="Canbo Hotel, luxury hotel, Sri Lanka, waterfall view, spa, resort, accommodation">
+    <meta name="author" content="Canbo Hotel">
+    <meta property="og:title" content="Canbo Hotel - Serenity Meets Luxury">
+    <meta property="og:description"
+        content="Experience the perfect blend of nature and luxury at Canbo Hotel with stunning waterfall views.">
+    <meta property="og:type" content="website">
+    <title>Canbo Hotel - Serenity Meets Luxury</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="images/logo.png" alt="Canbo Hotel Logo" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li class="mobile-logo-item">
+                    <a href="#home" onclick="closeMobileMenu()">
+                        <img src="images/logo.png" alt="Canbo Hotel Logo" class="mobile-logo">
+                    </a>
+                </li>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="wedding.html" class="nav-link">Weddings</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#booking" class="nav-link nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-image">
+            <img src="images/hero-hotel.jpg" alt="Canbo Hotel Exterior with Waterfall View">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up">Welcome to Canbo Hotel</h1>
+            <p class="hero-subtitle fade-in-up delay-1">Serenity Meets Luxury</p>
+            <p class="hero-tagline fade-in-up delay-2"><i class="fas fa-water"></i> Stream Waterfall Views</p>
+            <a href="#booking" class="hero-cta fade-in-up delay-3">Book Now</a>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#rooms" class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Rooms Gallery Section -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Accommodations</span>
+                <h2 class="section-title">Our Rooms & Suites</h2>
+                <p class="section-desc">Experience comfort and elegance in our thoughtfully designed spaces</p>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="images/room-deluxe.jpg" alt="Deluxe Room at Canbo Hotel">
+                        <div class="room-overlay">
+                            <button class="room-btn view-details" data-room="deluxe">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Deluxe Room</h3>
+                        <p class="room-price"><span class="currency">LKR</span> 15,000<span
+                                class="per-night">/night</span></p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Suite -->
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="images/room-suite.jpg" alt="Luxury Suite at Canbo Hotel">
+                        <div class="room-overlay">
+                            <button class="room-btn view-details" data-room="suite">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Premium Suite</h3>
+                        <p class="room-price"><span class="currency">LKR</span> 28,000<span
+                                class="per-night">/night</span></p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pool View -->
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="images/room-poolview.jpg" alt="Pool View Room at Canbo Hotel">
+                        <div class="room-overlay">
+                            <button class="room-btn view-details" data-room="poolview">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Pool View Room</h3>
+                        <p class="room-price"><span class="currency">LKR</span> 22,000<span
+                                class="per-night">/night</span></p>
+                        <div class="room-features">
+                            <span><i class="fas fa-water"></i> Pool Access</span>
+                            <span><i class="fas fa-sun"></i> Balcony</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Room -->
+                <div class="room-card fade-in">
+                    <div class="room-image">
+                        <img src="images/room-family.jpg" alt="Family Room at Canbo Hotel">
+                        <div class="room-overlay">
+                            <button class="room-btn view-details" data-room="family">View Details</button>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Family Room</h3>
+                        <p class="room-price"><span class="currency">LKR</span> 35,000<span
+                                class="per-night">/night</span></p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 2 Queen Beds</span>
+                            <span><i class="fas fa-users"></i> 4 Guests</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities" id="facilities">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Amenities</span>
+                <h2 class="section-title">Hotel Facilities</h2>
+                <p class="section-desc">Everything you need for a perfect stay</p>
+            </div>
+
+            <div class="facilities-grid">
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="facility-name">Restaurant</h3>
+                    <p class="facility-desc">Fine dining with local and international cuisine</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3 class="facility-name">Infinity Pool</h3>
+                    <p class="facility-desc">Stunning pool with waterfall views</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="facility-name">Spa & Wellness</h3>
+                    <p class="facility-desc">Rejuvenating treatments and massages</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 class="facility-name">Free WiFi</h3>
+                    <p class="facility-desc">High-speed internet throughout the hotel</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="facility-name">Free Parking</h3>
+                    <p class="facility-desc">Secure parking for all guests</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 class="facility-name">24/7 Service</h3>
+                    <p class="facility-desc">Round-the-clock concierge assistance</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 class="facility-name">AC Rooms</h3>
+                    <p class="facility-desc">Stay cool and comfortable with climate control</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3 class="facility-name">Daily Housekeeping</h3>
+                    <p class="facility-desc">Fresh linens and spotless rooms every day</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-shower"></i>
+                    </div>
+                    <h3 class="facility-name">Hot & Cold Water</h3>
+                    <p class="facility-desc">Enjoy refreshing showers with adjustable temperature</p>
+                </div>
+
+                <div class="facility-item fade-in">
+                    <div class="facility-icon">
+                        <i class="fas fa-bath"></i>
+                    </div>
+                    <h3 class="facility-name">Attached Bathrooms</h3>
+                    <p class="facility-desc">Private, modern bathrooms with all amenities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Preview Section -->
+    <section class="wedding-preview" id="wedding-preview">
+        <div class="wedding-preview-overlay"></div>
+        <div class="container">
+            <div class="wedding-preview-content fade-in">
+                <span class="section-tag-light">Dream Weddings</span>
+                <h2 class="section-title-light">Say "I Do" in Paradise</h2>
+                <p class="section-desc-light">Create timeless memories with a stunning waterfall backdrop. Our dedicated
+                    team ensures every detail is perfect.</p>
+                <a href="wedding.html" class="btn-wedding">View Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Moments</span>
+                <h2 class="section-title">Photo Gallery</h2>
+                <p class="section-desc">Glimpses of your perfect getaway</p>
+            </div>
+        </div>
+
+        <div class="gallery-carousel-wrapper">
+            <button class="gallery-nav gallery-nav-prev" id="galleryPrev" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="gallery-carousel-container">
+                <div class="gallery-carousel" id="galleryCarousel">
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-restaurant.jpg" alt="Canbo Hotel Restaurant">
+                        <p class="polaroid-caption">Fine Dining</p>
+                    </div>
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-pool.jpg" alt="Infinity Pool">
+                        <p class="polaroid-caption">Sunset Pool</p>
+                    </div>
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-spa.jpg" alt="Spa Treatment Room">
+                        <p class="polaroid-caption">Spa & Wellness</p>
+                    </div>
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-food.jpg" alt="Gourmet Cuisine">
+                        <p class="polaroid-caption">Local Cuisine</p>
+                    </div>
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-waterfall.jpg" alt="Waterfall View">
+                        <p class="polaroid-caption">Nature's Beauty</p>
+                    </div>
+                    <div class="gallery-item polaroid">
+                        <img src="images/gallery-garden.jpg" alt="Tropical Garden">
+                        <p class="polaroid-caption">Garden Walk</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="gallery-nav gallery-nav-next" id="galleryNext" aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="gallery-dots" id="galleryDots">
+            <!-- Dots will be generated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Our Location</h2>
+                <p class="section-desc">Nestled in the heart of Sri Lanka's waterfall country</p>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info fade-in">
+                    <div class="location-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Address</h3>
+                        <p>Canbo Hotel<br>Mahiyanagana Rd,<br>Bibila, Sri Lanka.</p>
+                    </div>
+                    <div class="location-card">
+                        <h3><i class="fas fa-phone"></i> Contact</h3>
+                        <p>Phone: 077-777-8744<br>Email: info@canbohotel.com</p>
+                    </div>
+                    <div class="location-card">
+                        <h3><i class="fas fa-clock"></i> Hours</h3>
+                        <p>Check-in: 2:00 PM<br>Check-out: 12:00 PM<br>Front Desk: 24/7</p>
+                    </div>
+                </div>
+
+                <div class="location-map fade-in">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15842.90425643263!2d81.0571!3d6.9895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae380434e1554c7%3A0x291608404c937d9c!2sDunhinda%20Falls!5e0!3m2!1sen!2slk!4v1699999999999!5m2!1sen!2slk"
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Canbo Hotel Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Reservations</span>
+                <h2 class="section-title">Book Your Stay</h2>
+                <p class="section-desc">Reserve your perfect room today</p>
+            </div>
+
+            <div class="booking-form-container fade-in">
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+                                required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+94 XX XXX XXXX" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="roomType">Room Type</label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">Select a room</option>
+                                <option value="deluxe">Deluxe Room - LKR 15,000</option>
+                                <option value="poolview">Pool View Room - LKR 22,000</option>
+                                <option value="suite">Premium Suite - LKR 28,000</option>
+                                <option value="family">Family Room - LKR 35,000</option>
+                            </select>
+                            <span class="error-message" id="roomError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">Check-in Date</label>
+                            <input type="date" id="checkIn" name="checkIn" required>
+                            <span class="error-message" id="checkInError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkOut">Check-out Date</label>
+                            <input type="date" id="checkOut" name="checkOut" required>
+                            <span class="error-message" id="checkOutError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5+">5+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="specialRequests">Special Requests</label>
+                            <input type="text" id="specialRequests" name="specialRequests"
+                                placeholder="Any special requirements?">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="booking-submit">
+                        <span class="btn-text">Confirm Booking</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Canbo Hotel Logo" class="footer-logo">
+                    <p class="footer-tagline">Stream Waterfall Views</p>
+                    <p class="footer-desc">Experience the perfect blend of nature and luxury at Canbo Hotel, where
+                        serenity meets unparalleled comfort.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> 077-777-8744</p>
+                    <p><i class="fab fa-whatsapp"></i> 078-253-1079</p>
+                    <p><i class="fas fa-envelope"></i> info@canbohotel.com</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Canbo Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Room Details Modal -->
+    <div class="modal" id="roomModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Booking Request Received!</h3>
+            <p>Thank you for choosing Canbo Hotel. We will contact you shortly to confirm your reservation.</p>
+            <button class="success-close" id="successClose">Close</button>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

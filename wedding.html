@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Celebrate your love at Canbo Hotel. Elegant venues, luxury packages, and breathtaking waterfall views for your perfect wedding.">
+    <meta name="keywords" content="Canbo Hotel Wedding, wedding venue Sri Lanka, destination wedding, waterfall wedding, luxury wedding">
+    <meta name="author" content="Canbo Hotel">
+    <meta property="og:title" content="Weddings at Canbo Hotel - Your Dream Day">
+    <meta property="og:description"
+        content="Experience the perfect blend of nature and luxury for your special day at Canbo Hotel.">
+    <meta property="og:type" content="website">
+    <title>Weddings at Canbo Hotel | Your Dream Day</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="Canbo Hotel Logo" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li class="mobile-logo-item">
+                    <a href="index.html" onclick="closeMobileMenu()">
+                        <img src="images/logo.png" alt="Canbo Hotel Logo" class="mobile-logo">
+                    </a>
+                </li>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#venues" class="nav-link">Venues</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#inquiry" class="nav-link nav-cta">Inquire Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Wedding Hero Section -->
+    <section class="hero wedding-hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-image">
+            <img src="images/wedding-hero.jpg" alt="Romantic Wedding Setup">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up">Your Dream Wedding</h1>
+            <p class="hero-subtitle fade-in-up delay-1">In the Heart of Nature</p>
+            <p class="hero-tagline fade-in-up delay-2"><i class="fas fa-heart"></i> Unforgettable Moments</p>
+            <a href="#venues" class="hero-cta fade-in-up delay-3">Explore Venues</a>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#venues" class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Venues Section -->
+    <section class="wedding-venues" id="venues">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">The Perfect Setting</span>
+                <h2 class="section-title">Our Venues</h2>
+                <p class="section-desc">Choose from our breathtaking outdoor and indoor locations</p>
+            </div>
+
+            <div class="venues-grid">
+                <!-- Outdoor Garden -->
+                <div class="venue-card fade-in">
+                    <div class="venue-image">
+                        <img src="images/venue-garden.jpg" alt="Outdoor Waterfall Garden">
+                        <div class="venue-overlay">
+                            <h3>Outdoor Waterfall Garden</h3>
+                        </div>
+                    </div>
+                    <div class="venue-info">
+                        <h3>Outdoor Waterfall Garden</h3>
+                        <p>Exchange vows with the majestic waterfall as your backdrop. Our lush tropical garden offers a serene and picturesque setting for up to 150 guests.</p>
+                        <ul class="venue-features">
+                            <li><i class="fas fa-users"></i> Up to 150 Guests</li>
+                            <li><i class="fas fa-water"></i> Waterfall View</li>
+                            <li><i class="fas fa-sun"></i> Open Air</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Luxury Ballroom -->
+                <div class="venue-card fade-in">
+                    <div class="venue-image">
+                        <img src="images/venue-ballroom.jpg" alt="Luxury Ballroom">
+                        <div class="venue-overlay">
+                            <h3>Luxury Ballroom</h3>
+                        </div>
+                    </div>
+                    <div class="venue-info">
+                        <h3>Luxury Ballroom</h3>
+                        <p>Celebrate in style in our elegant climate-controlled ballroom. Featuring crystal chandeliers and panoramic windows, it accommodates up to 300 guests.</p>
+                        <ul class="venue-features">
+                            <li><i class="fas fa-users"></i> Up to 300 Guests</li>
+                            <li><i class="fas fa-snowflake"></i> Air Conditioned</li>
+                            <li><i class="fas fa-music"></i> Audio System</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="wedding-packages" id="packages">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Tailored for You</span>
+                <h2 class="section-title">Wedding Packages</h2>
+                <p class="section-desc">Curated experiences to make your special day effortless</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Gold Package -->
+                <div class="package-card fade-in">
+                    <div class="package-header">
+                        <h3>Gold</h3>
+                        <div class="price">LKR 250,000</div>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Venue Rental (4 Hours)</li>
+                            <li><i class="fas fa-check"></i> Welcome Drinks</li>
+                            <li><i class="fas fa-check"></i> Buffet Dinner</li>
+                            <li><i class="fas fa-check"></i> Basic Floral Decor</li>
+                            <li><i class="fas fa-check"></i> Changing Room for Couple</li>
+                        </ul>
+                        <a href="#inquiry" class="package-btn">Select Package</a>
+                    </div>
+                </div>
+
+                <!-- Platinum Package -->
+                <div class="package-card featured fade-in">
+                    <div class="package-header">
+                        <h3>Platinum</h3>
+                        <div class="price">LKR 450,000</div>
+                        <span class="popular-tag">Most Popular</span>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Venue Rental (6 Hours)</li>
+                            <li><i class="fas fa-check"></i> Welcome Drinks & Canapés</li>
+                            <li><i class="fas fa-check"></i> Premium Buffet Dinner</li>
+                            <li><i class="fas fa-check"></i> Premium Potography</li>
+                            <li><i class="fas fa-check"></i> Theme Decor & Lighting</li>
+                            <li><i class="fas fa-check"></i> Overnight Suite for Couple</li>
+                            <li><i class="fas fa-check"></i> Live Music (Duo)</li>
+                        </ul>
+                        <a href="#inquiry" class="package-btn">Select Package</a>
+                    </div>
+                </div>
+
+                <!-- Diamond Package -->
+                <div class="package-card fade-in">
+                    <div class="package-header">
+                        <h3>Diamond</h3>
+                        <div class="price">LKR 750,000</div>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Full Day Venue Access</li>
+                            <li><i class="fas fa-check"></i> Premium Bar Service</li>
+                            <li><i class="fas fa-check"></i> 5-Course Sit-down Dinner</li>
+                            <li><i class="fas fa-check"></i> Luxury Floral Arrangements</li>
+                            <li><i class="fas fa-check"></i> 2 Night Honeymoon Stay</li>
+                            <li><i class="fas fa-check"></i> DJ & Entertainment</li>
+                            <li><i class="fas fa-check"></i> Wedding Planner</li>
+                        </ul>
+                        <a href="#inquiry" class="package-btn">Select Package</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="wedding-services" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Everything You Need</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-desc">We handle the details so you can enjoy the moment</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-item fade-in">
+                    <div class="service-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Photography</h3>
+                    <p>Capture every precious moment with our professional in-house photographers.</p>
+                </div>
+                <div class="service-item fade-in">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Catering</h3>
+                    <p>Exquisite menus crafted by our expert chefs to delight your guests.</p>
+                </div>
+                <div class="service-item fade-in">
+                    <div class="service-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Decor</h3>
+                    <p>Stunning floral arrangements and themed setups to match your vision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form -->
+    <section class="inquiry" id="inquiry">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Start Planning</span>
+                <h2 class="section-title">Enquire Now</h2>
+                <p class="section-desc">Tell us about your dream wedding and we'll be in touch</p>
+            </div>
+
+            <div class="booking-form-container fade-in">
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+94 XX XXX XXXX" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventDate">Event Date</label>
+                            <input type="date" id="eventDate" name="eventDate" required>
+                            <span class="error-message" id="dateError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="package">Interested Package</label>
+                            <select id="package" name="package">
+                                <option value="">Select a package</option>
+                                <option value="gold">Gold Package</option>
+                                <option value="platinum">Platinum Package</option>
+                                <option value="diamond">Diamond Package</option>
+                                <option value="custom">Custom Requirement</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guestCount">Estimated Guests</label>
+                            <select id="guestCount" name="guestCount">
+                                <option value="<50">Less than 50</option>
+                                <option value="50-100">50 - 100</option>
+                                <option value="100-200">100 - 200</option>
+                                <option value="200+">200+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message / Vision</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your wedding vision..."></textarea>
+                    </div>
+
+                    <button type="submit" class="booking-submit">
+                        <span class="btn-text">Send Inquiry</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Canbo Hotel Logo" class="footer-logo">
+                    <p class="footer-tagline">Stream Waterfall Views</p>
+                    <p class="footer-desc">Experience the perfect blend of nature and luxury at Canbo Hotel, where serenity meets unparalleled comfort.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> 077-777-8744</p>
+                    <p><i class="fab fa-whatsapp"></i> 078-253-1079</p>
+                    <p><i class="fas fa-envelope"></i>info@canbohotel.com</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#venues">Venues</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#inquiry">Inquire Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Canbo Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Inquiry Sent!</h3>
+            <p>Thank you for reaching out. Our wedding specialist will contact you shortly.</p>
+            <button class="success-close" id="successClose">Close</button>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
